@@ -1,0 +1,22 @@
+﻿<h1>DisplayAll Details</h1>
+<div>
+    <form asp-action="DisplayAll_Pageload" asp-controller="DisplayAll" method="get">
+        <table id="t01" class="table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>State name</th>
+                    <th>District name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Qualification</th>
+                    <th>Photo</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in ViewBag.userdetails)
+                {
+                    <tr>
+                        <td>@item.sname</td>
+                        <td>@item.stName</td>
+                        <td>@item.dName</td>
